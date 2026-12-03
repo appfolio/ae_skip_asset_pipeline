@@ -57,7 +57,7 @@
     "serialize-javascript": "7.0.5",
     "sha.js": "2.4.12",
     "postcss-svgo/svgo": "2.8.4",
-    "tar": "^7.5.21",
+    "tar": "^7.5.24",
     "terser": "5.14.2",
     "yaml": "1.10.3"
   }
